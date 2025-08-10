@@ -1,0 +1,29 @@
+.hero-section {
+  height: 90vh;
+  background: linear-gradient(15deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+}
+
+.overlay {
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.9) 0%, rgba(46, 125, 50, 0.7) 100%);
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  max-width: 600px;
+}
+
+.btn {
+  backdrop-filter: saturate(180%) blur(16px);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
